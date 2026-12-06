@@ -8,23 +8,25 @@ permissions:
 jobs:
   build-packages:
     runs-on: ubuntu-latest
-    container:
-      image: ghcr.io/termux/package-builder:latest
-      options: --user builder --device /dev/fuse --cap-add SYS_ADMIN
     steps:
       - uses: actions/checkout@v4
-      - name: Receteleri kopyala ve derle
+      - name: Receteleri Docker konteynerinde derle
         run: |
-          WORKSPACE_DIR=$(pwd)
-          export HOME=/home/builder
-          rm -rf /home/builder/build-env
-          git clone --depth 1 https://github.com/termux/termux-packages.git /home/builder/build-env
-          cp -r "$WORKSPACE_DIR"/recipes/* /home/builder/build-env/packages/
-          cd /home/builder/build-env
-          for pkg in $(ls "$WORKSPACE_DIR"/recipes); do
-            ./build-package.sh -a aarch64 "$pkg"
-          done
-          cp /home/builder/build-env/output/*.deb "$WORKSPACE_DIR"/pool/main/
+          mkdir -p out
+          docker run --rm --privileged \
+            -v "${{ github.workspace }}/recipes:/recipes:ro" \
+            -v "${{ github.workspace }}/out:/out" \
+            ghcr.io/termux/package-builder:latest \
+            bash -c '
+              cp -r /recipes/* /tmp/termux-packages/packages/
+              cd /tmp/termux-packages
+              for pkg in $(ls /recipes); do
+                ./build-package.sh -a aarch64 "$pkg"
+              done
+              cp /tmp/termux-packages/output/*.deb /out/
+            '
+          cp out/*.deb pool/main/
+          rm -rf out
       - name: APT indekslerini guncelle ve yayinla
         run: |
           chmod +x ./update-repo.sh

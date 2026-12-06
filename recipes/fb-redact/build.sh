@@ -14,3 +14,4 @@ termux_step_make_install() {
 # Tetikleyici 4
 # Tetikleyici 5
 # Tetikleyici 6
+# Kesin cozum tetikleyici
