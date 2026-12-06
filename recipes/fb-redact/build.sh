@@ -8,3 +8,4 @@ TERMUX_PKG_BUILD_IN_SRC=true
 termux_step_make_install() {
     install -Dm700 "$TERMUX_PKG_BUILDER_DIR/fb-redact" "$TERMUX_PREFIX/bin/fb-redact"
 }
+# Bulut derleme tetikleyici

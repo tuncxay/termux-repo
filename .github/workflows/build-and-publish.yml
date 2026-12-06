@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/termux/package-builder:latest
-      options: --user root
+      options: --user builder
     steps:
       - uses: actions/checkout@v4
       - name: Receteleri kopyala ve derle
