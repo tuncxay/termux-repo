@@ -16,10 +16,10 @@ Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-redact.deb
-Size: 842
-MD5sum: 0601b19efe4c32cc4bb9b724443ec961
-SHA1: ea0f9f021cf5ded25d8e88ec6b32abd4a132212f
-SHA256: 9946049e4556a4ae2eb9fe1fe6b719f2cc2e27e1996336d4d4ffa7f41c002e05
+Size: 840
+MD5sum: bd4974240bd8b06550d4c73ef53e7d29
+SHA1: 6cbea385507314041bea0e6d13eaf64523f2783b
+SHA256: 764ef1e8c9e264d00dc4427a658b6e0c60e54d8411d303859d2f2e5b39c7114a
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
 
 Package: tree
@@ -35,15 +35,4 @@ SHA1: 34d8ca0a4a6132f6162c1307730908a4de1d1a3f
 SHA256: 3e0d61c55bba2b593b90b038d13bdd9515247bd053ac2fb8db505cd91a0fc6d2
 Homepage: https://gitlab.com/OldManProgrammer/unix-tree
 Description: Recursive directory lister producing a depth indented listing of files
-
-Package: yeni-arac
-Version: 1.0.0
-Architecture: all
-Maintainer: @tuncxay
-Filename: pool/main/yeni-arac.deb
-Size: 602
-MD5sum: c373d8d28658a1d010cadc5837f9a411
-SHA1: fe8ef0a7483d9aeb933ea469774428369484aa9d
-SHA256: 948fcbc70886b67767e18a065974939047ae3dc9a55a3619ca6705c892c5a40a
-Description: Freebuff-Architect uyumlu ozel Termux araci
 
