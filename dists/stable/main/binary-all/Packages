@@ -1,35 +1,38 @@
 Package: benim-paketim
-Architecture: all
-Installed-Size: 48
-Maintainer: @local
 Version: 1.0.0
-Homepage: https://github.com/termux
-Description: Ozel yerel Termux test paketi
+Architecture: all
+Maintainer: @local
+Installed-Size: 48
 Filename: pool/main/benim-paketim_1.0.0_all.deb
 Size: 956
+MD5sum: 48db3b66d2f81aaf8d1e20dfee745a7a
+SHA1: ef10f9560292bcd1b3429d973826e6df5187a1cc
 SHA256: 7ffaca87531a2fea307d38d1311d977a169ebcc992f98125812e6bbda5601c41
+Homepage: https://github.com/termux
+Description: Ozel yerel Termux test paketi
 
 Package: fb-redact
 Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
+Filename: pool/main/fb-redact.deb
+Size: 864
+MD5sum: a16ed378a63e3031aded88f320ad0e3f
+SHA1: 3f1523fda543576690996821808f7ca79006bab3
+SHA256: dcaa513a1aa0b89bfea76d0937e209dee81622710d858469d4dd6622fdfbbef9
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
 
-
-
-Filename: pool/main/fb-redact.deb
-Size: 846
-SHA256: 6b25aa4264d045290cab65702072d6b29fc937415b35b538da7657cf343a8186
-
 Package: tree
-Architecture: aarch64
-Installed-Size: 139
-Maintainer: @termux
 Version: 2.3.2-1
-Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Architecture: aarch64
+Maintainer: @termux
+Installed-Size: 139
 Depends: libandroid-support
-Description: Recursive directory lister producing a depth indented listing of files
 Filename: pool/main/tree_2.3.2-1_aarch64.deb
 Size: 35960
+MD5sum: 949894af73f7307213ab67bf657079ed
+SHA1: 34d8ca0a4a6132f6162c1307730908a4de1d1a3f
 SHA256: 3e0d61c55bba2b593b90b038d13bdd9515247bd053ac2fb8db505cd91a0fc6d2
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Description: Recursive directory lister producing a depth indented listing of files
 
