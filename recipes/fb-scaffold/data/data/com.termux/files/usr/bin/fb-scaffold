@@ -1,0 +1,36 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+PKG="$1"
+DESC="${2:-Freebuff-Architect uyumlu ozel Termux CLI araci}"
+REPO_DIR="${HOME}/termux-repo"
+
+if [ -z "$PKG" ]; then
+  echo "Kullanim: fb-scaffold <paket-adi> [aciklama]"
+  exit 1
+fi
+
+TARGET="$REPO_DIR/recipes/$PKG"
+if [ -d "$TARGET" ]; then
+  echo "Hata: $TARGET zaten mevcut."
+  exit 1
+fi
+
+mkdir -p "$TARGET/DEBIAN" "$TARGET/data/data/com.termux/files/usr/bin"
+
+cat << CTRL > "$TARGET/DEBIAN/control"
+Package: $PKG
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Description: $DESC
+CTRL
+
+cat << 'BIN' > "$TARGET/data/data/com.termux/files/usr/bin/$PKG"
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+echo "Arac hazir: $(basename "$0")"
+BIN
+
+chmod -R 755 "$TARGET"
+echo "Olusturuldu: $TARGET"
+echo "Yayinlamak icin: cd $REPO_DIR && git pull --rebase origin main && git add recipes/$PKG && git commit -m 'Yeni paket: $PKG' && git push origin main"
