@@ -1,4 +1,4 @@
-name: Bulut Paket Derleme ve APT Yayin
+name: Hafif Bulut Paketleme ve APT Yayin
 on:
   push:
     paths: ['recipes/**']
@@ -6,29 +6,18 @@ on:
 permissions:
   contents: write
 jobs:
-  build-packages:
+  build-and-publish:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Receteleri Docker konteynerinde derle
+      - name: Paketleri dpkg-deb ile olustur
         run: |
-          mkdir -p out
-          chmod 777 out
-          docker run --rm --privileged \
-            -v "${{ github.workspace }}/recipes:/recipes:ro" \
-            -v "${{ github.workspace }}/out:/out" \
-            ghcr.io/termux/package-builder:latest \
-            bash -c '
-              git clone --depth 1 https://github.com/termux/termux-packages.git /home/builder/build-env
-              cp -r /recipes/* /home/builder/build-env/packages/
-              cd /home/builder/build-env
-              for pkg in $(ls /recipes); do
-                ./build-package.sh -a aarch64 "$pkg"
-              done
-              cp /home/builder/build-env/output/*.deb /out/
-            '
-          cp out/*.deb pool/main/
-          rm -rf out
+          mkdir -p pool/main
+          for dir in recipes/*/; do
+            pkg=$(basename "$dir")
+            chmod -R 755 "${dir}DEBIAN"
+            dpkg-deb --build "$dir" "pool/main/${pkg}.deb"
+          done
       - name: APT indekslerini guncelle ve yayinla
         run: |
           chmod +x ./update-repo.sh
@@ -36,5 +25,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add pool/ dists/
-          git commit -m "Bulut derleme: paketler guncellendi" || exit 0
+          git commit -m "Bulut paketleme: APT deposu guncellendi" || exit 0
           git push

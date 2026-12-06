@@ -1,0 +1,5 @@
+Package: fb-redact
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
