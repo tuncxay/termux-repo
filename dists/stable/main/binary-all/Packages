@@ -11,15 +11,26 @@ SHA256: 7ffaca87531a2fea307d38d1311d977a169ebcc992f98125812e6bbda5601c41
 Homepage: https://github.com/termux
 Description: Ozel yerel Termux test paketi
 
+Package: fb-clean
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Filename: pool/main/fb-clean.deb
+Size: 838
+MD5sum: 5ddf48d142207db636006b6c7043e299
+SHA1: 77e7b178b3ae86cee2e4bd1192469400000fa928
+SHA256: 7eb718066678dc0a11b582bd8536645b2f87d65f555bc5cdc6f24c5ca06194a4
+Description: Termux onbellek temizligi ve sistem durum raporu araci
+
 Package: fb-redact
 Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-redact.deb
 Size: 842
-MD5sum: df4c783d037a7563022ff4510de5c435
-SHA1: cef57970175e03f96f47e156bfe51c8726a16682
-SHA256: b11ca9c158aec2ae20a576454930c245dbb4afd01fb446de2bd7ab33f9bb332a
+MD5sum: 1a1cb2c7b4f9f941fd9971da0b5093c9
+SHA1: 2800c87e2fa038d8ce9a8bec522f4facfd52a5b5
+SHA256: 983db8219350c2eeeb92c39e6d06bd7efaf6050e296c8e37448ba81c1cebaee7
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
 
 Package: fb-scaffold
@@ -28,9 +39,9 @@ Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-scaffold.deb
 Size: 1058
-MD5sum: 1975af5ba416453de26547f3f6531e38
-SHA1: 0badd2793e6813ebee18e58df7e246d90ec90ff1
-SHA256: b218f62c5fcbc389ee70297eafb4bfc3e470f3d886e4af13d2bcecfa46b4a431
+MD5sum: 86f21f6db6e175fb4cc41e2922aecaca
+SHA1: 966ef81be86b14ae8011218d4b448696969e1d54
+SHA256: 0afa8ecf349f7ef48ef73b9988ad2dcf4888a8dab3851ea762115cfad0f98436
 Description: Freebuff-Architect uyumlu Termux paket tarifi olusturucu
 
 Package: fb-sync
@@ -38,10 +49,10 @@ Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-sync.deb
-Size: 786
-MD5sum: 36776f10ade7bad40df76135d66366f2
-SHA1: e49bb50be8959c6af8d344062c647b83031ec6cc
-SHA256: fab5dc22ddf21296943f8661a21ee8e914a1fe3aa22a4ffa167c8150fd8e2acb
+Size: 784
+MD5sum: 88f214a6a8ad2803bad51af187a139dc
+SHA1: 0b91fbac4667f0cc7b9c99c6c90010635a2e0d82
+SHA256: 5c21c140e3d4a335066f2aa7172cd54f4b5355e65a98a68b1276d90b1182dd8c
 Description: Termux repo ve APT kaynaklarini tek komutla esitleyen arac
 
 Package: tree
