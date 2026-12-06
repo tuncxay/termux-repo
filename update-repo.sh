@@ -2,10 +2,10 @@
 set -e
 cd "$(dirname "$0")"
 mkdir -p dists/stable/main/binary-aarch64 dists/stable/main/binary-all
-dpkg-scanpackages --arch aarch64 pool/main > dists/stable/main/binary-aarch64/Packages
+dpkg-scanpackages pool/main > dists/stable/main/binary-aarch64/Packages
 gzip -9c dists/stable/main/binary-aarch64/Packages > dists/stable/main/binary-aarch64/Packages.gz
-dpkg-scanpackages --arch all pool/main > dists/stable/main/binary-all/Packages
-gzip -9c dists/stable/main/binary-all/Packages > dists/stable/main/binary-all/Packages.gz
+cp dists/stable/main/binary-aarch64/Packages dists/stable/main/binary-all/Packages
+cp dists/stable/main/binary-aarch64/Packages.gz dists/stable/main/binary-all/Packages.gz
 cat << 'REL' > dists/stable/Release
 Origin: tuncxay
 Label: tuncxay-termux-repo
