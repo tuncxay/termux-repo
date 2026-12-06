@@ -18,7 +18,7 @@ jobs:
           git clone --depth 1 https://github.com/termux/termux-packages.git /tmp/termux-packages
           cp -r recipes/* /tmp/termux-packages/packages/
           cd /tmp/termux-packages
-          for pkg in $(ls recipes); do
+          for pkg in $(ls ${{ github.workspace }}/recipes); do
             ./build-package.sh -a aarch64 "$pkg"
           done
           cp /tmp/termux-packages/output/*.deb ${{ github.workspace }}/pool/main/
