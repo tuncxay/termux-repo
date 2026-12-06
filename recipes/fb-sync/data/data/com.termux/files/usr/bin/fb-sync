@@ -1,0 +1,12 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -e
+REPO_DIR="${HOME}/termux-repo"
+
+if [ -d "$REPO_DIR/.git" ]; then
+  echo "[1/2] Yerel depo uzak kaynakla esitleniyor..."
+  git -C "$REPO_DIR" pull --rebase origin main
+fi
+
+echo "[2/2] APT paket indeksleri guncelleniyor..."
+apt update
+echo "Senkronizasyon tamamlandi."

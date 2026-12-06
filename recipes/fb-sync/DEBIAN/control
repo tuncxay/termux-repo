@@ -1,0 +1,5 @@
+Package: fb-sync
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Description: Termux repo ve APT kaynaklarini tek komutla esitleyen arac
