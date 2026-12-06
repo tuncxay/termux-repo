@@ -1,0 +1,33 @@
+name: Bulut Paket Derleme ve APT Yayin
+on:
+  push:
+    paths: ['recipes/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build-packages:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/termux/package-builder:latest
+      options: --user root
+    steps:
+      - uses: actions/checkout@v4
+      - name: Receteleri kopyala ve derle
+        run: |
+          git clone --depth 1 https://github.com/termux/termux-packages.git /tmp/termux-packages
+          cp -r recipes/* /tmp/termux-packages/packages/
+          cd /tmp/termux-packages
+          for pkg in $(ls recipes); do
+            ./build-package.sh -a aarch64 "$pkg"
+          done
+          cp /tmp/termux-packages/output/*.deb ${{ github.workspace }}/pool/main/
+      - name: APT indekslerini guncelle ve yayinla
+        run: |
+          chmod +x ./update-repo.sh
+          ./update-repo.sh
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add pool/ dists/
+          git commit -m "Bulut derleme: paketler guncellendi" || exit 0
+          git push

@@ -1,0 +1,11 @@
+#!/data/data/com.termux/files/usr/bin/bash
+set -euo pipefail
+LIMIT=0
+[[ "${1:-}" == "--chat" ]] && LIMIT=1950
+OUTPUT=$(sed -E \
+    -e 's/gsk_[A-Za-z0-9_-]+/gsk_[REDACTED]/g' \
+    -e 's/gh[pousr]_[A-Za-z0-9_]+/gh_[REDACTED]/g' \
+    -e 's/(Bearer[[:space:]]+)[A-Za-z0-9._-]+/\1[REDACTED]/gi' \
+    -e "s|/data/data/com.termux/files/home|~|g" \
+    -e "s|${HOME}|~|g")
+if [[ "$LIMIT" -gt 0 ]]; then printf "%s" "$OUTPUT" | head -c "$LIMIT"; else printf "%s\n" "$OUTPUT"; fi
