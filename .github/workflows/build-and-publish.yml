@@ -13,17 +13,19 @@ jobs:
       - name: Receteleri Docker konteynerinde derle
         run: |
           mkdir -p out
+          chmod 777 out
           docker run --rm --privileged \
             -v "${{ github.workspace }}/recipes:/recipes:ro" \
             -v "${{ github.workspace }}/out:/out" \
             ghcr.io/termux/package-builder:latest \
             bash -c '
-              cp -r /recipes/* /tmp/termux-packages/packages/
-              cd /tmp/termux-packages
+              git clone --depth 1 https://github.com/termux/termux-packages.git /home/builder/build-env
+              cp -r /recipes/* /home/builder/build-env/packages/
+              cd /home/builder/build-env
               for pkg in $(ls /recipes); do
                 ./build-package.sh -a aarch64 "$pkg"
               done
-              cp /tmp/termux-packages/output/*.deb /out/
+              cp /home/builder/build-env/output/*.deb /out/
             '
           cp out/*.deb pool/main/
           rm -rf out
