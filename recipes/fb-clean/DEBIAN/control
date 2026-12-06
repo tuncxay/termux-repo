@@ -1,0 +1,5 @@
+Package: fb-clean
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Description: Termux onbellek temizligi ve sistem durum raporu araci
