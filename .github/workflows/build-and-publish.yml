@@ -15,14 +15,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: Receteleri kopyala ve derle
         run: |
+          WORKSPACE_DIR=$(pwd)
           rm -rf /home/builder/build-env
           git clone --depth 1 https://github.com/termux/termux-packages.git /home/builder/build-env
-          cp -r ${{ github.workspace }}/recipes/* /home/builder/build-env/packages/
+          cp -r "$WORKSPACE_DIR"/recipes/* /home/builder/build-env/packages/
           cd /home/builder/build-env
-          for pkg in $(ls ${{ github.workspace }}/recipes); do
+          for pkg in $(ls "$WORKSPACE_DIR"/recipes); do
             ./build-package.sh -a aarch64 "$pkg"
           done
-          cp /home/builder/build-env/output/*.deb ${{ github.workspace }}/pool/main/
+          cp /home/builder/build-env/output/*.deb "$WORKSPACE_DIR"/pool/main/
       - name: APT indekslerini guncelle ve yayinla
         run: |
           chmod +x ./update-repo.sh
