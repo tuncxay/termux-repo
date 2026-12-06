@@ -16,11 +16,22 @@ Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-redact.deb
-Size: 840
-MD5sum: bd4974240bd8b06550d4c73ef53e7d29
-SHA1: 6cbea385507314041bea0e6d13eaf64523f2783b
-SHA256: 764ef1e8c9e264d00dc4427a658b6e0c60e54d8411d303859d2f2e5b39c7114a
+Size: 842
+MD5sum: 72226b7a2c95ba567b04f7e3ce0685c4
+SHA1: f64fa47c2728cd9de3e6e2264afb4eeae5f841ee
+SHA256: 180683081c82b82d65441de6852735f92e6d3b71d87b98ca1ab2987ae56caeff
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
+
+Package: fb-scaffold
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Filename: pool/main/fb-scaffold.deb
+Size: 1058
+MD5sum: 5982389a12539bb60446200ac60a1b31
+SHA1: 9d60fe588457fa722a28c8f5ece1f72ef28c6520
+SHA256: 034ec1dc673a8533f45a437468c09cecbf5620d76c1411f5d28562ba99ff1cdf
+Description: Freebuff-Architect uyumlu Termux paket tarifi olusturucu
 
 Package: tree
 Version: 2.3.2-1
