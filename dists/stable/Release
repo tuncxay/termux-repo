@@ -1,0 +1,11 @@
+Origin: OzelTermuxRepo
+Label: OzelTermuxRepo
+Suite: stable
+Codename: stable
+Architectures: aarch64 all
+Components: main
+Description: Ozel Termux APT Deposu
+Date: $(date -Ru)
+SHA256:
+ $(sha256sum dists/stable/main/binary-aarch64/Packages | awk '{print $1}') $(wc -c < dists/stable/main/binary-aarch64/Packages | tr -d ' ') main/binary-aarch64/Packages
+ $(sha256sum dists/stable/main/binary-aarch64/Packages.gz | awk '{print $1}') $(wc -c < dists/stable/main/binary-aarch64/Packages.gz | tr -d ' ') main/binary-aarch64/Packages.gz
