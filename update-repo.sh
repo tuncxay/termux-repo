@@ -1,4 +1,4 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/usr/bin/env bash
 cd ~/termux-repo
 
 PKG_FILE="dists/stable/main/binary-aarch64/Packages"
