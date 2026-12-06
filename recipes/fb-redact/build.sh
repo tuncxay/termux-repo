@@ -10,3 +10,4 @@ termux_step_make_install() {
 }
 # Bulut derleme tetikleyici
 # Tetikleyici 2
+# Tetikleyici 3
