@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Receteleri kopyala ve derle
         run: |
-          git clone --depth 1 https://github.com/termux/termux-packages.git /tmp/termux-packages
+          rm -rf /tmp/termux-packages && git clone --depth 1 https://github.com/termux/termux-packages.git /tmp/termux-packages
           cp -r recipes/* /tmp/termux-packages/packages/
           cd /tmp/termux-packages
           for pkg in $(ls ${{ github.workspace }}/recipes); do
