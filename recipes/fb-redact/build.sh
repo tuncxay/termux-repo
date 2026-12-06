@@ -12,3 +12,4 @@ termux_step_make_install() {
 # Tetikleyici 2
 # Tetikleyici 3
 # Tetikleyici 4
+# Tetikleyici 5

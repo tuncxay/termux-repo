@@ -16,6 +16,7 @@ jobs:
       - name: Receteleri kopyala ve derle
         run: |
           WORKSPACE_DIR=$(pwd)
+          export HOME=/home/builder
           rm -rf /home/builder/build-env
           git clone --depth 1 https://github.com/termux/termux-packages.git /home/builder/build-env
           cp -r "$WORKSPACE_DIR"/recipes/* /home/builder/build-env/packages/
