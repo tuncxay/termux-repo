@@ -17,9 +17,9 @@ Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-redact.deb
 Size: 842
-MD5sum: 72226b7a2c95ba567b04f7e3ce0685c4
-SHA1: f64fa47c2728cd9de3e6e2264afb4eeae5f841ee
-SHA256: 180683081c82b82d65441de6852735f92e6d3b71d87b98ca1ab2987ae56caeff
+MD5sum: df4c783d037a7563022ff4510de5c435
+SHA1: cef57970175e03f96f47e156bfe51c8726a16682
+SHA256: b11ca9c158aec2ae20a576454930c245dbb4afd01fb446de2bd7ab33f9bb332a
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
 
 Package: fb-scaffold
@@ -28,10 +28,21 @@ Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-scaffold.deb
 Size: 1058
-MD5sum: 5982389a12539bb60446200ac60a1b31
-SHA1: 9d60fe588457fa722a28c8f5ece1f72ef28c6520
-SHA256: 034ec1dc673a8533f45a437468c09cecbf5620d76c1411f5d28562ba99ff1cdf
+MD5sum: 1975af5ba416453de26547f3f6531e38
+SHA1: 0badd2793e6813ebee18e58df7e246d90ec90ff1
+SHA256: b218f62c5fcbc389ee70297eafb4bfc3e470f3d886e4af13d2bcecfa46b4a431
 Description: Freebuff-Architect uyumlu Termux paket tarifi olusturucu
+
+Package: fb-sync
+Version: 1.0.0
+Architecture: all
+Maintainer: @tuncxay
+Filename: pool/main/fb-sync.deb
+Size: 786
+MD5sum: 36776f10ade7bad40df76135d66366f2
+SHA1: e49bb50be8959c6af8d344062c647b83031ec6cc
+SHA256: fab5dc22ddf21296943f8661a21ee8e914a1fe3aa22a4ffa167c8150fd8e2acb
+Description: Termux repo ve APT kaynaklarini tek komutla esitleyen arac
 
 Package: tree
 Version: 2.3.2-1
