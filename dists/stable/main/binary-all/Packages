@@ -21,3 +21,15 @@ Filename: pool/main/tree_2.3.2-1_aarch64.deb
 Size: 35960
 SHA256: 3e0d61c55bba2b593b90b038d13bdd9515247bd053ac2fb8db505cd91a0fc6d2
 
+Package: tree
+Architecture: aarch64
+Installed-Size: 139
+Maintainer: @termux
+Version: 2.3.2
+Homepage: https://gitlab.com/OldManProgrammer/unix-tree
+Depends: libandroid-support
+Description: Recursive directory lister producing a depth indented listing of files
+Filename: pool/main/tree_2.3.2_aarch64.deb
+Size: 35976
+SHA256: 027b9ba9d76b7a18e34f4bd25b5ca743c2b157ba413fdb7e837e56f3dabc2936
+
