@@ -1,33 +1,19 @@
 #!/usr/bin/env bash
-cd ~/termux-repo
-
-PKG_FILE="dists/stable/main/binary-aarch64/Packages"
-> "$PKG_FILE"
-
-for deb in pool/main/*.deb; do
-    dpkg-deb -f "$deb" >> "$PKG_FILE"
-    echo "Filename: $deb" >> "$PKG_FILE"
-    echo "Size: $(wc -c < "$deb" | tr -d ' ')" >> "$PKG_FILE"
-    echo "SHA256: $(sha256sum "$deb" | awk '{print $1}')" >> "$PKG_FILE"
-    echo "" >> "$PKG_FILE"
-done
-
-gzip -k -f "$PKG_FILE"
-cp "$PKG_FILE" dists/stable/main/binary-all/Packages
-gzip -k -f dists/stable/main/binary-all/Packages
-
+set -e
+cd "$(dirname "$0")"
+mkdir -p dists/stable/main/binary-aarch64 dists/stable/main/binary-all
+dpkg-scanpackages --arch aarch64 pool/main > dists/stable/main/binary-aarch64/Packages
+gzip -9c dists/stable/main/binary-aarch64/Packages > dists/stable/main/binary-aarch64/Packages.gz
+dpkg-scanpackages --arch all pool/main > dists/stable/main/binary-all/Packages
+gzip -9c dists/stable/main/binary-all/Packages > dists/stable/main/binary-all/Packages.gz
 cat << 'REL' > dists/stable/Release
-Origin: OzelTermuxRepo
-Label: OzelTermuxRepo
+Origin: tuncxay
+Label: tuncxay-termux-repo
 Suite: stable
 Codename: stable
 Architectures: aarch64 all
 Components: main
-Description: Ozel Termux APT Deposu
-Date: $(date -Ru)
-SHA256:
- $(sha256sum dists/stable/main/binary-aarch64/Packages | awk '{print $1}') $(wc -c < dists/stable/main/binary-aarch64/Packages | tr -d ' ') main/binary-aarch64/Packages
- $(sha256sum dists/stable/main/binary-aarch64/Packages.gz | awk '{print $1}') $(wc -c < dists/stable/main/binary-aarch64/Packages.gz | tr -d ' ') main/binary-aarch64/Packages.gz
+Description: Tuncxay Ozel Termux APT Deposu
 REL
-
-echo "Depo indeksleri basariyla olusturuldu!"
+apt-ftparchive release dists/stable >> dists/stable/Release
+echo "Repo indeksleri basariyla olusturuldu."
