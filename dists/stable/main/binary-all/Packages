@@ -16,10 +16,10 @@ Version: 1.0.0
 Architecture: all
 Maintainer: @tuncxay
 Filename: pool/main/fb-redact.deb
-Size: 864
-MD5sum: a16ed378a63e3031aded88f320ad0e3f
-SHA1: 3f1523fda543576690996821808f7ca79006bab3
-SHA256: dcaa513a1aa0b89bfea76d0937e209dee81622710d858469d4dd6622fdfbbef9
+Size: 840
+MD5sum: 479fcbee144fbf6690cde5e1097205ab
+SHA1: f08cdac5e67b64d596e1c6f9feb5c5fcbf24e7eb
+SHA256: 810b84e1cead2795e53d6b345b6f5602add6740c58d7d4b234a0078f53d69567
 Description: Freebuff-Architect uyumlu gizlilik maskeleme (redact) CLI araci
 
 Package: tree

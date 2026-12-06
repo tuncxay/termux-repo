@@ -5,28 +5,28 @@ Codename: stable
 Architectures: aarch64 all
 Components: main
 Description: Tuncxay Ozel Termux APT Deposu
-Date: Sun, 06 Dec 2026 22:35:15 +0000
+Date: Sun, 06 Dec 2026 22:39:02 +0000
 MD5Sum:
- cc420b2eaaf5bcfbee3f9987a3011b73              200 Release
- 531cea12410b2741ccffb9a9ab7a5b01             1229 main/binary-aarch64/Packages
- 8140c7bb84ea347da5732eda7ec5e87b              709 main/binary-aarch64/Packages.gz
- 531cea12410b2741ccffb9a9ab7a5b01             1229 main/binary-all/Packages
- 8140c7bb84ea347da5732eda7ec5e87b              709 main/binary-all/Packages.gz
+ 56b95df99d76cde580981089727ade2e              200 Release
+ 01b3caa19b677cdde33fcd34ffd32ca3             1229 main/binary-aarch64/Packages
+ 13e2e93c877725a3726580ac0add1d22              706 main/binary-aarch64/Packages.gz
+ 01b3caa19b677cdde33fcd34ffd32ca3             1229 main/binary-all/Packages
+ 13e2e93c877725a3726580ac0add1d22              706 main/binary-all/Packages.gz
 SHA1:
- 69ce74c4a6fef927437edc85c8ee4d8fe4a8de2b              200 Release
- 2a461f5eb14a816839bfa3c1dff53dc345ff148c             1229 main/binary-aarch64/Packages
- 0920c13b66255ab805eda7a26dca590523381d41              709 main/binary-aarch64/Packages.gz
- 2a461f5eb14a816839bfa3c1dff53dc345ff148c             1229 main/binary-all/Packages
- 0920c13b66255ab805eda7a26dca590523381d41              709 main/binary-all/Packages.gz
+ 256849937084069eae95078a0dd1b5cfbee8ab35              200 Release
+ d5e016e14847fc0f1ca9f12a7c88caabfb26e5d5             1229 main/binary-aarch64/Packages
+ 6806c8a7ec9e9e364c26ecfb64c21c3d43973e9f              706 main/binary-aarch64/Packages.gz
+ d5e016e14847fc0f1ca9f12a7c88caabfb26e5d5             1229 main/binary-all/Packages
+ 6806c8a7ec9e9e364c26ecfb64c21c3d43973e9f              706 main/binary-all/Packages.gz
 SHA256:
- b269d92ae14741cc2d98c062bb6248bedee85070cc616493ea3c7a4bc31f6722              200 Release
- 27f6b394daf04e1b7846ea84efc9057af17858e10bed5af8b1890d18d949ecb6             1229 main/binary-aarch64/Packages
- f6035e1fddc6d693d90cda0e3a280c86601718a55a4ec30ac4cfb15f5579de9e              709 main/binary-aarch64/Packages.gz
- 27f6b394daf04e1b7846ea84efc9057af17858e10bed5af8b1890d18d949ecb6             1229 main/binary-all/Packages
- f6035e1fddc6d693d90cda0e3a280c86601718a55a4ec30ac4cfb15f5579de9e              709 main/binary-all/Packages.gz
+ 881c059ee7c0d32a24f52f6b01352b057d5e6de5b8ab142178ba433f580ab166              200 Release
+ d217e7822a6f31eba69f8dbfba00528cd4a70f3825641f14c5a42dd5b33846eb             1229 main/binary-aarch64/Packages
+ a7cc403a9c6184102da4b03bd64cee0e74be900bcd9b16304451f0d2c19ddb87              706 main/binary-aarch64/Packages.gz
+ d217e7822a6f31eba69f8dbfba00528cd4a70f3825641f14c5a42dd5b33846eb             1229 main/binary-all/Packages
+ a7cc403a9c6184102da4b03bd64cee0e74be900bcd9b16304451f0d2c19ddb87              706 main/binary-all/Packages.gz
 SHA512:
- 311e39614f9017e20ba68402351d353d0ee30b58316f2407d49f6b416d3d22fcd0c6d4a6293518658bee02efb8ab541628a34f13704cbcd7a8e1ef7bbd2850f9              200 Release
- 350e396b4ce3d718b82c87a8d1a63baf949cb502cf72e6659b8faac4c059a16aa82b00316e85da190eefbedbb86ac18c58a94881edb64f21a4301127c7cf06d9             1229 main/binary-aarch64/Packages
- faca707e49ce9f7f488370885cad2f8d00ee4523ba83fb2f575acf8bd585c3e3c07c9a15af17ea311dd056ea9fb7c6926f9f78767451f299fe017ce28373795c              709 main/binary-aarch64/Packages.gz
- 350e396b4ce3d718b82c87a8d1a63baf949cb502cf72e6659b8faac4c059a16aa82b00316e85da190eefbedbb86ac18c58a94881edb64f21a4301127c7cf06d9             1229 main/binary-all/Packages
- faca707e49ce9f7f488370885cad2f8d00ee4523ba83fb2f575acf8bd585c3e3c07c9a15af17ea311dd056ea9fb7c6926f9f78767451f299fe017ce28373795c              709 main/binary-all/Packages.gz
+ bcef086651afe149a5ac74c0b02fb00c0a6f559639dd1396d45d49e8765c9c44dfcf52ed11df6c19c277d96674ee5231e6f24b58c1dc1d06930dc41aae08eaa7              200 Release
+ 860484c428fd2407c7e368c8e62987bbac78657f34ddf014fa78494019c4b085ef03dd9cbee58767c08263a8c57f655d96b02643162cc69099325a72fc8074eb             1229 main/binary-aarch64/Packages
+ 89baca9d0cdb8c618b3fd19db866b7cba7a387cdc155ccbe4975dc875ff7f5b9c8e18e8204ad42dc52af3f5c71fa2e90e3f744211351381b5bfc6e73af3aac1b              706 main/binary-aarch64/Packages.gz
+ 860484c428fd2407c7e368c8e62987bbac78657f34ddf014fa78494019c4b085ef03dd9cbee58767c08263a8c57f655d96b02643162cc69099325a72fc8074eb             1229 main/binary-all/Packages
+ 89baca9d0cdb8c618b3fd19db866b7cba7a387cdc155ccbe4975dc875ff7f5b9c8e18e8204ad42dc52af3f5c71fa2e90e3f744211351381b5bfc6e73af3aac1b              706 main/binary-all/Packages.gz
