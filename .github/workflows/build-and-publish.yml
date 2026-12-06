@@ -20,8 +20,8 @@ jobs:
           done
       - name: APT indekslerini guncelle ve yayinla
         run: |
-          chmod +x ./update-repo.sh
-          ./update-repo.sh
+          chmod +x bash ./update-repo.sh
+          bash ./update-repo.sh
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add pool/ dists/
