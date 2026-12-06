@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     container:
       image: ghcr.io/termux/package-builder:latest
-      options: --user builder
+      options: --user builder --device /dev/fuse --cap-add SYS_ADMIN
     steps:
       - uses: actions/checkout@v4
       - name: Receteleri kopyala ve derle
